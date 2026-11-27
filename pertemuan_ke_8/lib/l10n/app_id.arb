@@ -1,0 +1,10 @@
+{
+    "aapTitle": "Direktori Mahasiswa",
+    "detailTitle" : "Detail Pengguna",
+    "email": "Email",
+    "city": "Kota",
+    "language" : "Bahasa",
+    "errorMessage": "Gagal mengambil Data",
+    "retry": "Coba Lagi",
+    "noData": "Tidak ada data pengguna"
+}
